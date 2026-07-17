@@ -1,0 +1,24 @@
+# pycache
+*.pyc
+*.pyc
+*/__pycache__/*
+*.pth
+# vscode
+.vscode/*
+*.vscode
+*vscode
+# test
+temp.py
+# logs
+log/train
+log/test
+log/baseline
+# externals
+external/Boundary-Detection-Evaluation-Tools/
+external/M2H/
+external/SwinMTL/
+# base_options
+configs/base_options.py
+# TensorRT artifacts
+tensorRT/artifacts/
+.torch/
