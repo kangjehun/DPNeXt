@@ -1,0 +1,9 @@
+accelerate launch \
+  main.py \
+  --exp_name "nyuv2_dpnexts_test" \
+  --backbone "dinov2_vits14_reg" \
+  --dataset "nyuv2" \
+  --crop_size 448 576 \
+  --mode "test" \
+  --batch_size 1 \
+  --checkpoint "checkpoints/nyuv2_dpnexts.ckpt"

@@ -1,0 +1,15 @@
+accelerate launch \
+  main.py \
+  --exp_name "dpt" \
+  --batch_size 8 \
+  --base_lr 1e-3 \
+  --workers 16 \
+  --backbone "dinov2_vits14_reg" \
+  --dataset "cityscapes" \
+  --crop_size 518 518 \
+  --val_freq 50 \
+  --model_save_freq 50 \
+  --epochs 400 \
+  --warmup_ratio 0.05 \
+  --mode "train" \
+  --decoder "dpt"

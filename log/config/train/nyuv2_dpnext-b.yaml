@@ -1,0 +1,19 @@
+accelerate launch \
+  main.py \
+  --exp_name "nyuv2_dpnext-b" \
+  --batch_size 8 \
+  --base_lr 1e-3 \
+  --workers 8 \
+  --backbone "dinov2_vitb14_reg" \
+  --dataset "nyuv2" \
+  --crop_size 448 576 \
+  --val_freq 50 \
+  --model_save_freq 50 \
+  --epochs 400 \
+  --warmup_ratio 0.05 \
+  --mode "train" \
+  --decoder "dpnext" \
+  --w_seg 1.0 \
+  --w_depth 1.5 \
+  --w_boundary 50.0 \
+  --w_normal 10.0

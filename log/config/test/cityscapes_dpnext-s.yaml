@@ -1,0 +1,9 @@
+accelerate launch \
+  main.py \
+  --exp_name "cityscapes_dpnexts_test" \
+  --backbone "dinov2_vits14_reg" \
+  --dataset "cityscapes" \
+  --crop_size 518 518 \
+  --mode "test" \
+  --batch_size 1 \
+  --checkpoint "checkpoints/cityscapes_dpnexts.ckpt"

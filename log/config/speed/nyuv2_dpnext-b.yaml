@@ -1,0 +1,9 @@
+python main.py \
+  --exp_name "nyuv2_dpnextb_speed" \
+  --backbone "dinov2_vitb14_reg" \
+  --dataset "nyuv2" \
+  --crop_size 224 224 \
+  --speed_resolution 224 224 \
+  --mode "speed" \
+  --batch_size 1 \
+  --decoder "dpnext"
