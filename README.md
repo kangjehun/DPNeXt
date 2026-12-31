@@ -5,7 +5,7 @@
 
 <div style="line-height: 1.1;"><sup>1</sup>School of Electrical Engineering, Korea Advanced Institute of Science and Technology (KAIST)<br><sup>†</sup>Corresponding author</div>
 
-<p><a href="https://arxiv.org/abs/2607.16012"><img src="https://img.shields.io/badge/arXiv-2607.16012-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv Preprint"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="Apache 2.0 License"></a> <a href="https://huggingface.co/datasets/jehun0923/dpnext-cityscapes-pseudodepth"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow" alt="Hugging Face Dataset"></a></p>
+<p><a href="https://arxiv.org/abs/2607.16012"><img src="https://img.shields.io/badge/arXiv-2607.16012-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv Preprint"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="Apache 2.0 License"></a> <a href="https://huggingface.co/datasets/jehun0923/dpnext-cityscapes-pseudodepth"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow" alt="Hugging Face Dataset"></a> <a href="#video"><img src="https://img.shields.io/badge/IROS%202026-Demo-34699A" alt="IROS 2026 demo video"></a></p>
 </div>
 
 <img src="docs/Fig1_Overall_Architecture.png" width="100%" alt="Overview of the DPNeXt framework"/>
@@ -52,7 +52,7 @@
 
 - [x] Release DPNeXt decoder code
 - [x] Release dataset preparation guides and [pseudo-depth labels](https://huggingface.co/datasets/jehun0923/dpnext-cityscapes-pseudodepth)
-- [ ] Release inference result videos
+- [x] Release the [inference demo on Cityscapes and KITTI](#video)
 - [x] Release [pretrained checkpoints](#pretrained-checkpoints) and [inference code](utils/test.py)
 - [x] Release [training code](#training)
 
@@ -68,7 +68,7 @@ The core DPNeXt decoder is implemented in [`model/DPNeXt/decoders/dpnext.py`](mo
 
 - **26.06.17(Wed)** DPNeXt is accepted at IROS 2026!
 - **26.07.17(Fri)** The [arXiv preprint](https://arxiv.org/abs/2607.16012) and GitHub repository are available.
-- **26.12.31(Thu)** We released training and evaluation code, five [checkpoints](#pretrained-checkpoints) and the [Cityscapes pseudo-depth labels](https://huggingface.co/datasets/jehun0923/dpnext-cityscapes-pseudodepth).
+- **26.12.31(Thu)** We released training and evaluation code, five [checkpoints](#pretrained-checkpoints), [Cityscapes pseudo-depth labels](https://huggingface.co/datasets/jehun0923/dpnext-cityscapes-pseudodepth) and the [IROS demo](#video).
 
 # Installation
 
@@ -404,7 +404,9 @@ python main.py \
 
 ## Video
 
-Demo videos will be released soon.
+[Download the IROS 2026 demo](https://raw.githubusercontent.com/kangjehun/DPNeXt/main/docs/DPNeXt_IROS_2026.mp4) · MP4 · 1080p · 2 min 7 s · 29.5 MB
+
+The video introduces the DPNeXt architecture and shows predictions on [Cityscapes](https://www.cityscapes-dataset.com/) driving sequences and zero-shot inference on [KITTI](https://www.cvlibs.net/datasets/kitti/). Each example pairs the RGB input with depth estimates, semantic segmentation, a bird’s-eye view and a 3D reconstruction.
 
 ## Pretrained Checkpoints
 
